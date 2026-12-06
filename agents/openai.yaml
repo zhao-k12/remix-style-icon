@@ -1,0 +1,4 @@
+interface:
+  display_name: "Remix 风格图标制作"
+  short_description: "制作和审查 B 端 UI 图标及图标组，支持 Remix 风格对照和 SVG 交付"
+  default_prompt: "使用 $remix-style-icon 审查这组 B 端图标，先对照 Remix 官方样本，判断整组的轮廓、线面关系和原尺寸表现。"
